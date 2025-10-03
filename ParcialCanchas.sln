@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParcialCanchas", "ParcialCanchas\ParcialCanchas.csproj", "{CEFD3712-8CAF-4D28-95FA-C6B25D0BE5B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CEFD3712-8CAF-4D28-95FA-C6B25D0BE5B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEFD3712-8CAF-4D28-95FA-C6B25D0BE5B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEFD3712-8CAF-4D28-95FA-C6B25D0BE5B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEFD3712-8CAF-4D28-95FA-C6B25D0BE5B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB0E9C18-D2BB-46C6-B2FD-373B522CA4CA}
+	EndGlobalSection
+EndGlobal
