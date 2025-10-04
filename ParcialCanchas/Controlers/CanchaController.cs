@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using ParcialCanchas.Models;
 using ParcialCanchas.Services.Interfaces;
-
+//sexo
 namespace ParcialCanchas.Controlers
 {
     [Route("api/[controller]")]
